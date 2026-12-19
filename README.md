@@ -1,5 +1,7 @@
 # gemini-flash-lite-migrator
 
+[![CI](https://github.com/nazaa-arch/gemini-flash-lite-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/gemini-flash-lite-migrator/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Perkakas **Python + TypeScript** untuk memindai repositori kode, mengganti referensi model Gemini yang *deprecated* per 1 Desember 2026 (`gemini-2.5-flash`, `gemini-2.0-flash`, dll.) ke **`gemini-3.5-flash-lite`**, menghasilkan *unified diff*, serta mengukur latensi (min / p50 / p95 / max).
 
 ## Tujuan
